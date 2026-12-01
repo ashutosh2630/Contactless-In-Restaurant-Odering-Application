@@ -4,7 +4,7 @@
    ============================================================ */
 gsap.registerPlugin(ScrollTrigger);
 
-const scrollContainer = document.querySelector('.main');
+const scrollContainer = document.querySelector('body');
 const locomotiveScroll = new window.LocomotiveScroll({
   el: scrollContainer,
   smooth: true,
