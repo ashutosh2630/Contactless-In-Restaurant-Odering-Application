@@ -4,5 +4,5 @@ This Project Contains two wweb pages .
 2nd is 'kitchen.html' which is a sort of backend webpage for restaurant
 
 -----------------LINKS----------------------
-Link 1st:https://deadwalker26.github.io/Contactless-In-Restaurant-Odering-Application/
-Link 2nd:https://deadwalker26.github.io/Contactless-In-Restaurant-Odering-Application/kitchen.html
+Link 1st:https://ashutosh2630.github.io/Contactless-In-Restaurant-Odering-Application/
+Link 2nd:https://ashutosh2630.github.io/Contactless-In-Restaurant-Odering-Application/kitchen.html
