@@ -2,17 +2,7 @@
    customer.js — dine-in ordering screen logic
    Relies on MENU, addOrder, nextOrderNumber from shared.js
    ============================================================ */
-gsap.registerPlugin(ScrollTrigger);
 
-const scrollContainer = document.querySelector('body');
-const locomotiveScroll = new window.LocomotiveScroll({
-  el: scrollContainer,
-  smooth: true,
-  lerp: 0.08,
-  smartphone: { smooth: true },
-  tablet: { smooth: true },
-  laptop: { smooth: true }
-});
 const CATEGORIES = [...new Set(MENU.map((m) => m.cat))];
 const cart = {}; // id -> qty
 let appliedCouponCode = null;
